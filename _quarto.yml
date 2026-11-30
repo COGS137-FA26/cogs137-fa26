@@ -28,7 +28,8 @@ project:
     - content/labs/0[6-7]-*.qmd
     # Final project
     - content/cs/final.qmd
-    # - content/lectures/1[89]-*.qmd
+    - content/lectures/18-*.qmd
+    # - content/lectures/19-*.qmd
     # - content/lectures/20-*.qmd
     
 website:
@@ -125,8 +126,8 @@ website:
             href: content/lectures/16-oral-communication.qmd
           - text: "17: Project In-class Work"
             href: content/lectures/17-project-inclass.qmd
-      #     - text: "19: Presentations"
-      #       href: content/lectures/19-presentations.qmd
+          - text: "18: Presentations"
+            href: content/lectures/18-presentations.qmd
       - section: "Labs"
         contents:
           - text: "Lab 01: Tooling and R"
