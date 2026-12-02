@@ -22,7 +22,6 @@ A: Be present, ask questions if you have them, and give feedback! The post-lectu
 
 **Due Dates**:
 
--   👯 **Peer Evaluation** due (tonight) Mon 11/30 (11:59 PM)
 -   🔘 Lecture Participation survey "due" after class
 -   🔘 [SET Evaluations](https://set.ucsd.edu/) - complete by 8AM Sat
 -   📄 **Final Project** due *next* Friday (12/11)
@@ -30,7 +29,11 @@ A: Be present, ask questions if you have them, and give feedback! The post-lectu
     -   General Communication
     -   [final project team evaluation](https://forms.gle/ZVvPLLN7XwdbDm1aA)
 
-If you're presenting today, please grab a name tag and put your first name on it :)
+Notes:
+
+-   You will get your peer evaluation feedback (and class presentation, if applicable) today via GH Issue. I'll post on Piazza once it's there.
+-   If you're presenting today, please grab a name tag and put your first name on it :)
+-   Friday outside of class presnetations will be in my office (CSB 243)
 
 ## Student Presentations
 
@@ -39,5 +42,17 @@ If you're presenting today, please grab a name tag and put your first name on it
 1.  team purrr
 2.  team rvest
 3.  team readr
+
+**Wednesday:**
+
+1.  team tidyr
+2.  team forcats
+3.  team data-in-transit
+
+**Friday:**
+
+1.  team infinity
+2.  team 11:59 warriors
+3.  team ggplot2
 
 The lecture participation survey has slots for each team today, so if you want to open that up and give feedback there (and submit at end of class), I will share this anonymously with each team.
