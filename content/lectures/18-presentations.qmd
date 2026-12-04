@@ -24,6 +24,7 @@ A: Be present, ask questions if you have them, and give feedback! The post-lectu
 
 -   🔘 Lecture Participation survey "due" after class
 -   🔘 [SET Evaluations](https://set.ucsd.edu/) - complete by 8AM Sat
+-   🔘 [Post-course Survey](https://forms.gle/Usf9xaDWk5ADjd9v7) - complete by *next* Friday (12/11)
 -   📄 **Final Project** due *next* Friday (12/11)
     -   qmd/HTML in repo
     -   General Communication
@@ -31,9 +32,13 @@ A: Be present, ask questions if you have them, and give feedback! The post-lectu
 
 Notes:
 
--   You will get your peer evaluation feedback (and class presentation, if applicable) today via GH Issue. I'll post on Piazza once it's there.
+-   Peer evaluation feedback (and class feedback for presentations that have happened) on GH repo as Issue
+-   Lots of scores posted: CS02, mid-course feedback, peer review, rough draft
 -   If you're presenting today, please grab a name tag and put your first name on it :)
--   Friday outside of class presnetations will be in my office (CSB 243)
+
+## Thank you! 
+
+We've done a lot this quarter! I appreciate your interest in this course and time and effort put toward all the things!
 
 ## Student Presentations
 
@@ -51,8 +56,19 @@ Notes:
 
 **Friday:**
 
+The lecture participation survey has slots for each team today, so if you want to open that up and give feedback there (and submit at end of class), I will share this anonymously with each team.
+
 1.  team infinity
 2.  team 11:59 warriors
 3.  team ggplot2
 
-The lecture participation survey has slots for each team today, so if you want to open that up and give feedback there (and submit at end of class), I will share this anonymously with each team.
+--- 
+
+After class (no audience)
+
+4. readxl*
+5. lubridate
+6. dplyr
+7. glue
+8. haven*
+9. stringr

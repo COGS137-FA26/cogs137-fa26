@@ -26,7 +26,18 @@
     "href": "content/lectures/18-presentations.html#course-announcements",
     "title": "18-presentations",
     "section": "Course Announcements",
-    "text": "Course Announcements\nDue Dates:\n\n🔘 Lecture Participation survey “due” after class\n🔘 SET Evaluations - complete by 8AM Sat\n📄 Final Project due next Friday (12/11)\n\nqmd/HTML in repo\nGeneral Communication\nfinal project team evaluation\n\n\nNotes:\n\nYou will get your peer evaluation feedback (and class presentation, if applicable) today via GH Issue. I’ll post on Piazza once it’s there.\nIf you’re presenting today, please grab a name tag and put your first name on it :)\nFriday outside of class presnetations will be in my office (CSB 243)",
+    "text": "Course Announcements\nDue Dates:\n\n🔘 Lecture Participation survey “due” after class\n🔘 SET Evaluations - complete by 8AM Sat\n🔘 Post-course Survey - complete by next Friday (12/11)\n📄 Final Project due next Friday (12/11)\n\nqmd/HTML in repo\nGeneral Communication\nfinal project team evaluation\n\n\nNotes:\n\nPeer evaluation feedback (and class feedback for presentations that have happened) on GH repo as Issue\nLots of scores posted: CS02, mid-course feedback, peer review, rough draft\nIf you’re presenting today, please grab a name tag and put your first name on it :)",
+    "crumbs": [
+      "Notes",
+      "18: Presentations"
+    ]
+  },
+  {
+    "objectID": "content/lectures/18-presentations.html#thank-you",
+    "href": "content/lectures/18-presentations.html#thank-you",
+    "title": "18-presentations",
+    "section": "Thank you!",
+    "text": "Thank you!\nWe’ve done a lot this quarter! I appreciate your interest in this course and time and effort put toward all the things!",
     "crumbs": [
       "Notes",
       "18: Presentations"
@@ -37,7 +48,7 @@
     "href": "content/lectures/18-presentations.html#student-presentations-1",
     "title": "18-presentations",
     "section": "Student Presentations",
-    "text": "Student Presentations\nMonday:\n\nteam purrr\nteam rvest\nteam readr\n\nWednesday:\n\nteam tidyr\nteam forcats\nteam data-in-transit\n\nFriday:\n\nteam infinity\nteam 11:59 warriors\nteam ggplot2\n\nThe lecture participation survey has slots for each team today, so if you want to open that up and give feedback there (and submit at end of class), I will share this anonymously with each team.",
+    "text": "Student Presentations\nMonday:\n\nteam purrr\nteam rvest\nteam readr\n\nWednesday:\n\nteam tidyr\nteam forcats\nteam data-in-transit\n\nFriday:\nThe lecture participation survey has slots for each team today, so if you want to open that up and give feedback there (and submit at end of class), I will share this anonymously with each team.\n\nteam infinity\nteam 11:59 warriors\nteam ggplot2\n\n\nAfter class (no audience)\n\nreadxl*\nlubridate\ndplyr\nglue\nhaven*\nstringr",
     "crumbs": [
       "Notes",
       "18: Presentations"
@@ -55,14 +66,21 @@
     "href": "content/lectures/18-presentations-slides.html#course-announcements",
     "title": "18-presentations",
     "section": "Course Announcements",
-    "text": "Course Announcements\nDue Dates:\n\n🔘 Lecture Participation survey “due” after class\n🔘 SET Evaluations - complete by 8AM Sat\n📄 Final Project due next Friday (12/11)\n\nqmd/HTML in repo\nGeneral Communication\nfinal project team evaluation\n\n\nNotes:\n\nYou will get your peer evaluation feedback (and class presentation, if applicable) today via GH Issue. I’ll post on Piazza once it’s there.\nIf you’re presenting today, please grab a name tag and put your first name on it :)\nFriday outside of class presnetations will be in my office (CSB 243)"
+    "text": "Course Announcements\nDue Dates:\n\n🔘 Lecture Participation survey “due” after class\n🔘 SET Evaluations - complete by 8AM Sat\n🔘 Post-course Survey - complete by next Friday (12/11)\n📄 Final Project due next Friday (12/11)\n\nqmd/HTML in repo\nGeneral Communication\nfinal project team evaluation\n\n\nNotes:\n\nPeer evaluation feedback (and class feedback for presentations that have happened) on GH repo as Issue\nLots of scores posted: CS02, mid-course feedback, peer review, rough draft\nIf you’re presenting today, please grab a name tag and put your first name on it :)"
+  },
+  {
+    "objectID": "content/lectures/18-presentations-slides.html#thank-you",
+    "href": "content/lectures/18-presentations-slides.html#thank-you",
+    "title": "18-presentations",
+    "section": "Thank you!",
+    "text": "Thank you!\nWe’ve done a lot this quarter! I appreciate your interest in this course and time and effort put toward all the things!"
   },
   {
     "objectID": "content/lectures/18-presentations-slides.html#student-presentations-1",
     "href": "content/lectures/18-presentations-slides.html#student-presentations-1",
     "title": "18-presentations",
     "section": "Student Presentations",
-    "text": "Student Presentations\nMonday:\n\nteam purrr\nteam rvest\nteam readr\n\nWednesday:\n\nteam tidyr\nteam forcats\nteam data-in-transit\n\nFriday:\n\nteam infinity\nteam 11:59 warriors\nteam ggplot2\n\nThe lecture participation survey has slots for each team today, so if you want to open that up and give feedback there (and submit at end of class), I will share this anonymously with each team.\n\n\n\n\n🔗 https://cogs137-fa26.github.io/cogs137-fa26/"
+    "text": "Student Presentations\nMonday:\n\nteam purrr\nteam rvest\nteam readr\n\nWednesday:\n\nteam tidyr\nteam forcats\nteam data-in-transit\n\nFriday:\nThe lecture participation survey has slots for each team today, so if you want to open that up and give feedback there (and submit at end of class), I will share this anonymously with each team.\n\nteam infinity\nteam 11:59 warriors\nteam ggplot2"
   },
   {
     "objectID": "content/labs/07-lab-mlr.html",
